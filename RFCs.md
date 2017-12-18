@@ -1,1 +1,1 @@
-* [RFC Environment Management and Deployment](RFC-0001)
+* [RFC-0001 - Environment Management and Deployment](RFC-0001)
